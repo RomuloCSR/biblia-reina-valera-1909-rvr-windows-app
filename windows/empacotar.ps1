@@ -18,8 +18,8 @@ Copy-Item "..\ui" $pasta -Recurse
 
 # LEAME.txt em espanhol (o texto de tela dos apps é em espanhol)
 $leia = @"
-Biblia Reina-Valera 1909 - Ortografía actualizada · Dominio público
-App para Windows, versión 1.0
+Biblia Reina-Valera 1909 - Ortografía actualizada 12/2026 · Dominio público
+App para Windows, versión 1.0 · texto v.12/26
 
 Para abrir: haga doble clic en BibliaReinaValera1909.exe.
 No hace falta instalar y funciona sin internet.

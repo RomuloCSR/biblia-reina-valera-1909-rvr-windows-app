@@ -30,7 +30,7 @@ static std::wstring g_pasta_dados;
    Aceita apenas '#' ou '?' seguidos de letras, números e - _ = & / . : , */
 static std::wstring g_sufixo;
 
-static const wchar_t *TITULO_JANELA = L"Biblia Reina-Valera 1909";
+static const wchar_t *TITULO_JANELA = L"Biblia Reina-Valera 1909 \u00B7 v.12/26";
 /* A pasta ui\ é servida neste endereço local (não sai para a internet). Endereço fixo:
    o localStorage (último capítulo, letra, cor e modo) fica guardado entre uma abertura e outra. */
 static const wchar_t *HOST = L"rv1909.local";

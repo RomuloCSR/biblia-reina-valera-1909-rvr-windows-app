@@ -61,7 +61,7 @@
     $("btnLivro").textContent = l.n;
     $("btnCapitulo").textContent = "Cap. " + E.c;
     $("referencia").textContent = l.n + " " + E.c;
-    document.title = l.n + " " + E.c + " | Biblia Reina-Valera 1909";
+    document.title = l.n + " " + E.c + " | Biblia Reina-Valera 1909 · v.12/26";
     var caixa = $("texto");
     caixa.textContent = "";
     for (var i = 0; i < versos.length; i++) {

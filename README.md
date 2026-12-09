@@ -1,5 +1,7 @@
 # Biblia Reina-Valera 1909 — Computadora Windows
 
+**Versión 12/2026 · ortografía actualizada en diciembre de 2026**
+
 La Santa Biblia Reina-Valera 1909 completa en su computadora, con la ortografía actualizada. Dominio público.
 
 ## [🪟 Descargar para Windows](https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-windows-app/releases/latest/download/BibliaReinaValera1909-Windows.zip)
