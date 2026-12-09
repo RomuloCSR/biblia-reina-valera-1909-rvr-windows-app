@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es" data-cor="padrao" data-modo="claro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Biblia Reina-Valera 1909</title>
+<link rel="icon" type="image/png" href="imagens/icone.png">
+<link rel="stylesheet" href="css/estilo.css">
+<script src="js/tema.js"></script>
+</head>
+<body>
+<header class="topo">
+  <button type="button" class="inicio logo-botao" id="btnInicio" title="Inicio: lista de los libros" aria-label="Inicio"><img class="logo" src="imagens/icone.png" width="44" height="44" alt=""></button>
+  <div class="info">
+    <h1 class="marca"><button type="button" class="inicio marca-botao" id="btnInicioTitulo" title="Inicio: lista de los libros" aria-label="Inicio: Biblia Reina-Valera 1909">Biblia Reina-Valera 1909</button></h1>
+    <p class="edicao">Ortografía actualizada · Dominio público</p>
+    <p class="onde" id="onde">Cargando...</p>
+  </div>
+  <button type="button" class="icone" id="btnCor" title="Color: Original, Azul, Vino o Verde" aria-label="Cambiar el color"><span class="amostra" aria-hidden="true"></span></button>
+  <button type="button" class="icone" id="btnModo" title="Modo: claro u oscuro" aria-label="Cambiar entre modo claro y oscuro">◐</button>
+  <button type="button" class="icone" id="btnSobre" title="Acerca de esta Biblia" aria-label="Acerca de esta Biblia"><span class="info-i" aria-hidden="true">i</span></button>
+</header>
+
+<nav class="seletores" aria-label="Elegir testamento, libro y capítulo">
+  <button type="button" id="btnTestamento" title="Antiguo o Nuevo Testamento">AT</button>
+  <button type="button" id="btnLivro" title="Elegir el libro">Libro</button>
+  <button type="button" id="btnCapitulo" title="Elegir el capítulo">Cap. 1</button>
+</nav>
+
+<main id="leitura" tabindex="-1">
+  <div class="papel">
+    <h2 id="referencia" class="referencia"></h2>
+    <div id="texto" class="texto"></div>
+  </div>
+</main>
+
+<nav class="barra-baixo" aria-label="Capítulos">
+  <button type="button" class="ant" id="btnAnt" title="Capítulo anterior (←)">‹ Ant.</button>
+  <button type="button" class="meio" id="btnMenor" title="Letra más pequeña" aria-label="Letra más pequeña">A−</button>
+  <button type="button" class="meio" id="btnMaior" title="Letra más grande" aria-label="Letra más grande">A+</button>
+  <button type="button" id="btnCopiar" title="Copiar el capítulo o los versículos marcados">Copiar</button>
+  <button type="button" id="btnEnviar" title="Enviar el capítulo o los versículos marcados">Enviar</button>
+  <button type="button" class="prox" id="btnProx" title="Capítulo siguiente (→)">Sig. ›</button>
+</nav>
+
+<!-- Libros -->
+<div class="fundo" id="painelLivros" hidden>
+  <div class="painel" role="dialog" aria-modal="true" aria-labelledby="tituloLivros">
+    <div class="cab"><h2 id="tituloLivros">Elija el libro</h2><button type="button" class="icone" data-fechar aria-label="Cerrar">✕</button></div>
+    <div class="abas" id="abasLivros" role="group" aria-label="Testamento">
+      <button type="button" id="abaAT" aria-pressed="true">Antiguo Testamento</button>
+      <button type="button" id="abaNT" aria-pressed="false">Nuevo Testamento</button>
+    </div>
+    <div class="grade livros" id="gradeLivros"></div>
+  </div>
+</div>
+
+<!-- Capítulos -->
+<div class="fundo" id="painelCaps" hidden>
+  <div class="painel" role="dialog" aria-modal="true" aria-labelledby="tituloCaps">
+    <div class="cab"><h2 id="tituloCaps">Capítulos</h2><button type="button" class="icone" data-fechar aria-label="Cerrar">✕</button></div>
+    <div class="grade caps" id="gradeCaps"></div>
+  </div>
+</div>
+
+<!-- Acerca de (mismas palabras del Acerca de del sitio) -->
+<div class="fundo" id="painelSobre" hidden>
+  <div class="painel estreito" role="dialog" aria-modal="true" aria-labelledby="tituloSobre">
+    <div class="cab"><h2 id="tituloSobre">Acerca de</h2><button type="button" class="icone" data-fechar aria-label="Cerrar">✕</button></div>
+    <div class="sobre">
+      <p><b>Biblia Reina-Valera 1909</b> – Ortografía actualizada · Dominio público</p>
+      <h3>Qué es</h3>
+      <p>Es la Santa Biblia Reina-Valera 1909, de dominio público. Solo se puso al día la ortografía (por ejemplo, «fué» pasó a «fue»). Las palabras y el sentido son los mismos de 1909.</p>
+      <p>Los 66 libros, 1189 capítulos y 31 102 versículos. Gratis, sin anuncios y sin registro. Funciona sin internet.</p>
+      <h3>De dónde viene el texto</h3>
+      <p>El texto viene del proyecto abierto «Reina-Valera 1909, ortografía actualizada» (dominio público, CC0): <a href="https://github.com/RomuloCSR/reina-valera-1909-ortografia-actualizada" target="_blank" rel="noopener noreferrer">github.com/RomuloCSR/reina-valera-1909-ortografia-actualizada</a></p>
+      <h3>Proyecto abierto</h3>
+      <p><a href="https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-windows-app" target="_blank" rel="noopener noreferrer">github.com/RomuloCSR/biblia-reina-valera-1909-rvr-windows-app</a></p>
+      <p>¿Encontró un error? Avise solo por GitHub, en la pestaña <a href="https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-windows-app/issues" target="_blank" rel="noopener noreferrer">Issues</a>.</p>
+      <h3>Donativos</h3>
+      <p>Donativos voluntarios al ministerio por PayPal: rocosari@gmail.com</p>
+      <p class="versao-app">Versión de la app 1.0<br>Sitio: <a href="https://www.biblialivre.app.br/biblia-reina-valera-1909-rvr/" target="_blank" rel="noopener noreferrer">https://www.biblialivre.app.br/biblia-reina-valera-1909-rvr/</a></p>
+      <div class="acoes">
+        <a class="botao" href="https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-windows-app" target="_blank" rel="noopener noreferrer">Abrir GitHub</a>
+        <button type="button" class="contorno" data-fechar>Cerrar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="aviso" role="status" aria-live="polite"></div>
+
+<script src="dados/biblia.js"></script>
+<script src="js/leitor.js"></script>
+</body>
+</html>

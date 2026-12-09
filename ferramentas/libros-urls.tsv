@@ -1,0 +1,67 @@
+codigo_vpl	nombre	carpeta	pagina_del_libro	capitulos	primer_capitulo
+GEN	Génesis	genesis/	libro-de-genesis.html	50	genesis1.html
+EXO	Éxodo	exodo/	libro-de-exodo.html	40	exodo1.html
+LEV	Levítico	levitico/	libro-de-levitico.html	27	levitico1.html
+NUM	Números	numeros/	libro-de-numeros.html	36	numeros1.html
+DEU	Deuteronomio	deuteronomio/	libro-de-deuteronomio.html	34	deuteronomio1.html
+JOS	Josué	josue/	libro-de-josue.html	24	josue1.html
+JDG	Jueces	jueces/	libro-de-jueces.html	21	jueces1.html
+RUT	Rut	rut/	libro-de-rut.html	4	rut1.html
+1SA	1 Samuel	1-samuel/	libro-de-1-samuel.html	31	1-samuel1.html
+2SA	2 Samuel	2-samuel/	libro-de-2-samuel.html	24	2-samuel1.html
+1KI	1 Reyes	1-reyes/	libro-de-1-reyes.html	22	1-reyes1.html
+2KI	2 Reyes	2-reyes/	libro-de-2-reyes.html	25	2-reyes1.html
+1CH	1 Crónicas	1-cronicas/	libro-de-1-cronicas.html	29	1-cronicas1.html
+2CH	2 Crónicas	2-cronicas/	libro-de-2-cronicas.html	36	2-cronicas1.html
+EZR	Esdras	esdras/	libro-de-esdras.html	10	esdras1.html
+NEH	Nehemías	nehemias/	libro-de-nehemias.html	13	nehemias1.html
+EST	Ester	ester/	libro-de-ester.html	10	ester1.html
+JOB	Job	job/	libro-de-job.html	42	job1.html
+PSA	Salmos	salmos/	libro-de-salmos.html	150	salmos1.html
+PRO	Proverbios	proverbios/	libro-de-proverbios.html	31	proverbios1.html
+ECC	Eclesiastés	eclesiastes/	libro-de-eclesiastes.html	12	eclesiastes1.html
+SOL	Cantares	cantares/	libro-de-cantares.html	8	cantares1.html
+ISA	Isaías	isaias/	libro-de-isaias.html	66	isaias1.html
+JER	Jeremías	jeremias/	libro-de-jeremias.html	52	jeremias1.html
+LAM	Lamentaciones	lamentaciones/	libro-de-lamentaciones.html	5	lamentaciones1.html
+EZE	Ezequiel	ezequiel/	libro-de-ezequiel.html	48	ezequiel1.html
+DAN	Daniel	daniel/	libro-de-daniel.html	12	daniel1.html
+HOS	Oseas	oseas/	libro-de-oseas.html	14	oseas1.html
+JOE	Joel	joel/	libro-de-joel.html	3	joel1.html
+AMO	Amós	amos/	libro-de-amos.html	9	amos1.html
+OBA	Abdías	abdias/	libro-de-abdias.html	1	abdias1.html
+JON	Jonás	jonas/	libro-de-jonas.html	4	jonas1.html
+MIC	Miqueas	miqueas/	libro-de-miqueas.html	7	miqueas1.html
+NAH	Nahúm	nahum/	libro-de-nahum.html	3	nahum1.html
+HAB	Habacuc	habacuc/	libro-de-habacuc.html	3	habacuc1.html
+ZEP	Sofonías	sofonias/	libro-de-sofonias.html	3	sofonias1.html
+HAG	Hageo	hageo/	libro-de-hageo.html	2	hageo1.html
+ZEC	Zacarías	zacarias/	libro-de-zacarias.html	14	zacarias1.html
+MAL	Malaquías	malaquias/	libro-de-malaquias.html	4	malaquias1.html
+MAT	Mateo	mateo/	libro-de-mateo.html	28	mateo1.html
+MAR	Marcos	marcos/	libro-de-marcos.html	16	marcos1.html
+LUK	Lucas	lucas/	libro-de-lucas.html	24	lucas1.html
+JOH	Juan	juan/	libro-de-juan.html	21	juan1.html
+ACT	Hechos	hechos/	libro-de-hechos.html	28	hechos1.html
+ROM	Romanos	romanos/	libro-de-romanos.html	16	romanos1.html
+1CO	1 Corintios	1-corintios/	libro-de-1-corintios.html	16	1-corintios1.html
+2CO	2 Corintios	2-corintios/	libro-de-2-corintios.html	13	2-corintios1.html
+GAL	Gálatas	galatas/	libro-de-galatas.html	6	galatas1.html
+EPH	Efesios	efesios/	libro-de-efesios.html	6	efesios1.html
+PHI	Filipenses	filipenses/	libro-de-filipenses.html	4	filipenses1.html
+COL	Colosenses	colosenses/	libro-de-colosenses.html	4	colosenses1.html
+1TH	1 Tesalonicenses	1-tesalonicenses/	libro-de-1-tesalonicenses.html	5	1-tesalonicenses1.html
+2TH	2 Tesalonicenses	2-tesalonicenses/	libro-de-2-tesalonicenses.html	3	2-tesalonicenses1.html
+1TI	1 Timoteo	1-timoteo/	libro-de-1-timoteo.html	6	1-timoteo1.html
+2TI	2 Timoteo	2-timoteo/	libro-de-2-timoteo.html	4	2-timoteo1.html
+TIT	Tito	tito/	libro-de-tito.html	3	tito1.html
+PHM	Filemón	filemon/	libro-de-filemon.html	1	filemon1.html
+HEB	Hebreos	hebreos/	libro-de-hebreos.html	13	hebreos1.html
+JAM	Santiago	santiago/	libro-de-santiago.html	5	santiago1.html
+1PE	1 Pedro	1-pedro/	libro-de-1-pedro.html	5	1-pedro1.html
+2PE	2 Pedro	2-pedro/	libro-de-2-pedro.html	3	2-pedro1.html
+1JO	1 Juan	1-juan/	libro-de-1-juan.html	5	1-juan1.html
+2JO	2 Juan	2-juan/	libro-de-2-juan.html	1	2-juan1.html
+3JO	3 Juan	3-juan/	libro-de-3-juan.html	1	3-juan1.html
+JUD	Judas	judas/	libro-de-judas.html	1	judas1.html
+REV	Apocalipsis	apocalipsis/	libro-de-apocalipsis.html	22	apocalipsis1.html
